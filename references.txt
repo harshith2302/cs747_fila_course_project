@@ -1,0 +1,10 @@
+
+For understanding MiniChess rules and basic gameplay mechanics: [https://en.wikipedia.org/wiki/Minichess]
+Information about special moves, castling, and simplified strategies: [https://arxiv.org/pdf/1712.01815]
+Major information on agent design and evaluation strategies from course material: [https://www.cse.iitb.ac.in/~shivaram/teaching/cs747-a2025/index.html]
+Minimax algorithm concepts and evaluation function insights from lectures and course videos: [https://www.cse.iitb.ac.in/~shivaram/teaching/cs747-a2025/lectures/cs748-s2021-w02-l01.pdf]
+Heuristic evaluation in chess and simplified chess engines: [https://www.chessprogramming.org/Evaluation]
+Information on alpha-beta pruning optimization techniques: [https://www.chessprogramming.org/Alpha-Beta]
+Reinforcement learning and decision-making for board games: [https://www.cse.iitb.ac.in/~shivaram/teaching/cs747-a2025/rl-material]
+
+
